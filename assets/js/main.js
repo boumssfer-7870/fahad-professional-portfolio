@@ -113,14 +113,17 @@ const translations = {
             'From infrastructure to <span>integrated platforms.</span>',
 
         identityLead:
-            "My work combines infrastructure, networking, automation, " +
-            "smart technologies and hands-on engineering validation.",
+            "I am a hands-on infrastructure and platform engineering " +
+            "professional with more than two decades of experience across " +
+            "communications, networking, smart systems and technical operations.",
 
         identityText:
-            "This portfolio documents real engineering work, platform " +
-            "development, laboratory validation, integration projects " +
-            "and the systems built around them — with emphasis on " +
-            "practical implementation, reliability and measurable results.",
+            "My work has evolved from field deployment and systems integration " +
+            "into the design, development and validation of complete engineering " +
+            "platforms and laboratories. I combine network infrastructure, " +
+            "virtualization, automation, IoT, access technologies and real-world " +
+            "testing to build systems that are not only designed to work — " +
+            "but proven to work.",
 
         domainsEyebrow: "Engineering Domains",
 
@@ -170,9 +173,10 @@ const translations = {
         ],
 
         projectTexts: [
-            "Engineering laboratory and platform environment for " +
-            "infrastructure, orchestration, automation, integration " +
-            "and real-world validation.",
+            "A purpose-built engineering platform and laboratory " +
+            "environment integrating infrastructure, orchestration, " +
+            "automation, services and live validation into a unified " +
+            "system for developing and proving real-world solutions.",
 
             "Integrated office-services platform spanning access " +
             "technologies, device classes, operational workflows " +
@@ -192,9 +196,9 @@ const translations = {
         experienceYears: "Years of professional experience",
 
         experienceText:
-            "Across technical operations, communications, networking, " +
-            "surveillance systems, smart technologies, infrastructure " +
-            "deployment and engineering integration.",
+            "Built through hands-on technical work across communications, " +
+            "infrastructure, networking, surveillance systems, smart " +
+            "technologies and engineering integration.",
 
         contactEyebrow: "Contact",
 
@@ -506,8 +510,13 @@ function setLanguage(language) {
             paragraphs[1].textContent =
                 translation.projectTexts[index];
 
-            card.querySelector(".project-link").textContent =
-                translation.caseStudy;
+            const projectLink = card.querySelector(".project-link");
+
+            if (index === 0) {
+                projectLink.textContent = "View FSSS Case Study →";
+            } else {
+                projectLink.textContent = translation.caseStudy;
+            }
         });
 
 

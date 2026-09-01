@@ -925,16 +925,19 @@ button {
     display: grid;
 
     grid-template-columns:
-        1fr 1fr;
+        minmax(300px, 0.75fr)
+        minmax(0, 1.25fr);
 
-    gap: 90px;
+    gap: 70px;
 }
 
 
 .experience-content {
-    display: flex;
+    display: grid;
 
-    align-items: flex-start;
+    grid-template-columns: auto minmax(0, 1fr);
+
+    align-items: start;
 
     gap: 35px;
 
@@ -976,6 +979,56 @@ button {
     color: var(--text-soft);
 
     font-size: 0.94rem;
+}
+
+.experience-areas {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 1px;
+
+    margin-top: 32px;
+
+    border: 1px solid var(--border);
+
+    background: var(--border);
+}
+
+
+.experience-areas > div {
+    min-height: 190px;
+
+    padding: 24px;
+
+    background: var(--surface);
+
+    transition: var(--transition);
+}
+
+
+.experience-areas > div:hover {
+    background: var(--surface-light);
+}
+
+
+.experience-areas strong {
+    margin-bottom: 10px;
+
+    color: var(--text);
+
+    font-size: 0.92rem;
+
+    line-height: 1.4;
+}
+
+
+.experience-areas > div p {
+    color: var(--text-soft);
+
+    font-size: 0.84rem;
+
+    line-height: 1.65;
 }
 
 
@@ -1234,5 +1287,14 @@ button {
     .experience-content {
         flex-direction: column;
     }
+
+    .experience-areas {
+    grid-template-columns: 1fr;
+}
+
+
+.experience-areas > div {
+    min-height: auto;
+}
 
 }
