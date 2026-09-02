@@ -513,7 +513,15 @@ function setLanguage(language) {
             const projectLink = card.querySelector(".project-link");
 
             if (index === 0) {
-                projectLink.textContent = "View FSSS Case Study →";
+                projectLink.textContent =
+                    language === "ar"
+                        ? "عرض دراسة حالة FSSS ←"
+                        : "View FSSS Case Study →";
+            } else if (index === 1) {
+                projectLink.textContent =
+                    language === "ar"
+                        ? "عرض دراسة حالة OSSS ←"
+                        : "View OSSS Case Study →";
             } else {
                 projectLink.textContent = translation.caseStudy;
             }
