@@ -186,7 +186,7 @@ const translations = {
             "logs, automation scenarios and live operational evidence."
         ],
 
-        caseStudy: "Case Study — Coming Soon",
+        caseStudy: "View Device Validation Lab Case Study →",
 
         experienceEyebrow: "Professional Experience",
 
@@ -347,7 +347,7 @@ const translations = {
             "والسجلات وسيناريوهات الأتمتة والأدلة التشغيلية الحية."
         ],
 
-        caseStudy: "دراسة الحالة — قريبًا",
+        caseStudy: "عرض دراسة حالة مختبر التحقق من الأجهزة ←",
 
         experienceEyebrow: "الخبرة المهنية",
 
