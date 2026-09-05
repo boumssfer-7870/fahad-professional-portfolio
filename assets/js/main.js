@@ -209,7 +209,12 @@ const translations = {
             "Professional inquiries, engineering collaboration " +
             "and technical project discussions.",
 
-        github: "GitHub Profile",
+        contactButtons: [
+            "Email Me",
+            "LinkedIn",
+            "GitHub",
+            "WhatsApp"
+        ],
 
         footerPortfolio: "Professional Engineering Portfolio"
     },
@@ -364,7 +369,12 @@ const translations = {
             "للاستفسارات المهنية والتعاون الهندسي " +
             "ومناقشة المشاريع التقنية.",
 
-        github: "حساب GitHub",
+        contactButtons: [
+            "البريد الإلكتروني",
+            "LinkedIn",
+            "GitHub",
+            "WhatsApp"
+        ],
 
         footerPortfolio: "الملف الهندسي المهني"
     }
@@ -554,9 +564,15 @@ function setLanguage(language) {
     contact.querySelector(".contact-content > p").textContent =
         translation.contactText;
 
-    contact.querySelector(".button").textContent =
-        translation.github;
+    const contactButtons =
+        contact.querySelectorAll(".contact-actions .button");
 
+    contactButtons.forEach((button, index) => {
+        if (translation.contactButtons[index]) {
+            button.textContent =
+                translation.contactButtons[index];
+        }
+    });
 
     document.querySelector(".site-footer div > p")
         .textContent = translation.footerPortfolio;
